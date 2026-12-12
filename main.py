@@ -2,7 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "2 stars: 2:04 a.m., third packet this week, same unwashed mug -- and I'm not "
+    "2 stars: 2:04 a.m., third packet this week, same unwashed mug -- service warm, ambience "
+    "sticky, and I'm not "
     "even dinner, I'm just the warmest excuse you own for not going to bed."
 )
 
