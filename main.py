@@ -12,7 +12,7 @@ MAX_LEN = 199
 def render() -> str:
     entry = ENTRY.strip()
     if not entry:
-        raise SystemExit("ENTRY is empty")
+        raise SystemExit("ENTRY is empty or whitespace-only")
     if "\n" in entry or "\r" in entry:
         raise SystemExit("ENTRY must be a single line")
     if len(entry) > MAX_LEN:
